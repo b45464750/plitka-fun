@@ -1,0 +1,4 @@
+.token
+*.ps1
+*.bat
+*.sql
