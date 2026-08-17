@@ -256,38 +256,77 @@
       <div class="section-tag"><span class="ru">Почему выгодно</span><span class="ua">Чому вигідно</span></div>
       <h2 class="section-title"><span class="ru">Наша цена против <span>рынка</span></span><span class="ua">Наша ціна проти <span>ринку</span></span></h2>
     </div>
-    <div style="max-width:760px;margin:0 auto;" class="anim">
-      <table class="compare-table">
-        <thead>
-          <tr>
-            <th><span class="ru">Вариант</span><span class="ua">Варіант</span></th>
-            <th><span class="ru">Стоимость за м²</span><span class="ua">Вартість за м²</span></th>
-            <th><span class="ru">Что включено</span><span class="ua">Що включено</span></th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><span class="ru">Обычная плитка (рынок)</span><span class="ua">Звичайна плитка (ринок)</span></td>
-            <td class="price-cell bad">1 800–2 000 грн</td>
-            <td><span class="ru">Плитка + клей + работа + затирка + подрезка</span><span class="ua">Плитка + клей + робота + затирка + підрізка</span></td>
-          </tr>
-          <tr class="our-row">
-            <td>Плитка ДЕКОР <span class="badge">наш вариант</span></td>
-            <td class="price-cell good">950 грн</td>
-            <td><span class="ru">Материал + работа + уникальный дизайн</span><span class="ua">Матеріал + робота + унікальний дизайн</span></td>
-          </tr>
-          <tr>
-            <td><span class="ru">Плёночный потолок (рынок)</span><span class="ua">Плівковa стеля (ринок)</span></td>
-            <td class="price-cell">от 600 грн</td>
-            <td><span class="ru">ПВХ, выделяет фенолы, лопается на морозе</span><span class="ua">ПВХ, виділяє феноли, лопається на морозі</span></td>
-          </tr>
-          <tr class="our-row">
-            <td><span class="ru">Тканевый потолок <span class="badge">наш вариант</span></span><span class="ua">Тканинна стеля <span class="badge">наш варіант</span></span></td>
-            <td class="price-cell good"><span class="ru">= цена плёнки</span><span class="ua">= ціна плівки</span></td>
-            <td><span class="ru">ЭКО, дышит, морозостойкий, смотрится как бетон</span><span class="ua">ЕКО, дихає, морозостійкий, виглядає як бетон</span></td>
-          </tr>
-        </tbody>
-      </table>
+    <div class="compare-cards anim-group">
+
+      <!-- Плитка: рынок vs мы -->
+      <div class="compare-row anim">
+        <div class="compare-item compare-item--bad">
+          <div class="compare-item__tag ru">Рынок</div>
+          <div class="compare-item__tag ua">Ринок</div>
+          <div class="compare-item__title ru">Обычная плитка</div>
+          <div class="compare-item__title ua">Звичайна плитка</div>
+          <div class="compare-item__price" style="color:var(--red);">1 800–2 000 <span style="font-size:1rem;font-weight:500;">грн/м²</span></div>
+          <ul class="compare-item__list">
+            <li class="ru">Плитка + клей + работа + затирка</li>
+            <li class="ua">Плитка + клей + робота + затирка</li>
+            <li class="ru">Подрезка углов — ещё +20–30%</li>
+            <li class="ua">Підрізка кутів — ще +20–30%</li>
+            <li class="ru">Швы, неровности, скол</li>
+            <li class="ua">Шви, нерівності, скол</li>
+          </ul>
+        </div>
+        <div class="compare-vs">VS</div>
+        <div class="compare-item compare-item--good">
+          <div class="compare-item__tag ru" style="background:rgba(74,222,128,0.12);color:var(--green);border-color:rgba(74,222,128,0.3);">Наш вариант</div>
+          <div class="compare-item__tag ua" style="background:rgba(74,222,128,0.12);color:var(--green);border-color:rgba(74,222,128,0.3);">Наш варіант</div>
+          <div class="compare-item__title">Плитка ДЕКОР</div>
+          <div class="compare-item__price" style="color:var(--green);">950 <span style="font-size:1rem;font-weight:500;">грн/м²</span></div>
+          <ul class="compare-item__list">
+            <li class="ru">Материал + работа — всё включено</li>
+            <li class="ua">Матеріал + робота — все включено</li>
+            <li class="ru">Нет швов, нет подрезки</li>
+            <li class="ua">Немає швів, немає підрізки</li>
+            <li class="ru">Уникальный дизайн в подарок</li>
+            <li class="ua">Унікальний дизайн у подарунок</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Потолки: рынок vs мы -->
+      <div class="compare-row anim">
+        <div class="compare-item compare-item--bad">
+          <div class="compare-item__tag ru">Рынок</div>
+          <div class="compare-item__tag ua">Ринок</div>
+          <div class="compare-item__title ru">Плёночный потолок (ПВХ)</div>
+          <div class="compare-item__title ua">Плівкова стеля (ПВХ)</div>
+          <div class="compare-item__price" style="color:var(--red);">от 600 <span style="font-size:1rem;font-weight:500;">грн/м²</span></div>
+          <ul class="compare-item__list">
+            <li class="ru">Выделяет фенолы, запах</li>
+            <li class="ua">Виділяє феноли, запах</li>
+            <li class="ru">Лопается на морозе</li>
+            <li class="ua">Лопається на морозі</li>
+            <li class="ru">Выглядит дёшево</li>
+            <li class="ua">Виглядає дешево</li>
+          </ul>
+        </div>
+        <div class="compare-vs">VS</div>
+        <div class="compare-item compare-item--good">
+          <div class="compare-item__tag ru" style="background:rgba(74,222,128,0.12);color:var(--green);border-color:rgba(74,222,128,0.3);">Наш вариант</div>
+          <div class="compare-item__tag ua" style="background:rgba(74,222,128,0.12);color:var(--green);border-color:rgba(74,222,128,0.3);">Наш варіант</div>
+          <div class="compare-item__title ru">Тканевый потолок</div>
+          <div class="compare-item__title ua">Тканинна стеля</div>
+          <div class="compare-item__price" style="color:var(--green);">= <span style="font-size:1rem;font-weight:500;" class="ru">цена плёнки</span><span style="font-size:1rem;font-weight:500;" class="ua">ціна плівки</span></div>
+          <ul class="compare-item__list">
+            <li class="ru">ЭКО, дышит, без запаха</li>
+            <li class="ua">ЕКО, дихає, без запаху</li>
+            <li class="ru">Не лопается при -30°C</li>
+            <li class="ua">Не лопається при -30°C</li>
+            <li class="ru">Смотрится как бетон — дорого</li>
+            <li class="ua">Виглядає як бетон — дорого</li>
+          </ul>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
