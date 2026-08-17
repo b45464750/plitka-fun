@@ -1,0 +1,1198 @@
+
+1. Замените index.html полностью
+Если у вас CSS лежит рядом с index.html, путь style.css правильный.
+Если CSS лежит в папке css/, замените строку:
+html
+
+1
+на:
+html
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ремонт под ключ в Киеве | Плитка декор | Натяжные потолки — plitka.fun</title>
+  <meta name="description" content="Ремонт под ключ, дизайнерская плитка и натяжные потолки из ткани в Киеве. Работаем по смете, без сюрпризов.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+
+        <a href="index.html" class="logo">
+          <span class="logo__icon">◆</span>
+          <span class="logo__text">PLITKA.FUN</span>
+        </a>
+
+        <nav class="nav" id="nav">
+          <a href="#services" class="nav__link">
+            <span class="ru">Услуги</span>
+            <span class="ua">Послуги</span>
+          </a>
+
+          <a href="remont/index.html" class="nav__link">
+            <span class="ru">Ремонт под ключ</span>
+            <span class="ua">Ремонт під ключ</span>
+          </a>
+
+          <a href="plitka/index.html" class="nav__link">Плитка декор</a>
+
+          <a href="potolki/index.html" class="nav__link">
+            <span class="ru">Натяжные потолки</span>
+            <span class="ua">Натяжні стелі</span>
+          </a>
+
+          <a href="portfolio.html" class="nav__link">
+            <span class="ru">Портфолио</span>
+            <span class="ua">Портфоліо</span>
+          </a>
+
+          <a href="video.html" class="nav__link">
+            <span class="ru">Видео</span>
+            <span class="ua">Відео</span>
+          </a>
+
+          <a href="contacts.html" class="nav__link">
+            <span class="ru">Контакты</span>
+            <span class="ua">Контакти</span>
+          </a>
+        </nav>
+
+        <div class="header__right">
+          <button class="lang-toggle" id="langToggle" type="button" aria-label="Переключить язык">
+            <span data-lang="ru" class="active">RU</span>
+            <span class="lang-toggle__sep">|</span>
+            <span data-lang="ua">UA</span>
+          </button>
+
+          <a href="tel:+380663794857" class="btn btn--primary header__phone">+38 066 379 48 57</a>
+
+          <button class="burger" type="button" aria-label="Открыть меню">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__bg">
+        <div class="hero__gradient"></div>
+        <div class="hero__grid"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero__inner">
+
+          <div class="hero__badge">
+            <span class="ru">Киев · Ремонт и отделка</span>
+            <span class="ua">Київ · Ремонт та оздоблення</span>
+          </div>
+
+          <h1 class="hero__title">
+            <span class="ru">Ремонт, который <span class="hero__accent">говорит сам за себя</span></span>
+            <span class="ua">Ремонт, який <span class="hero__accent">говорить сам за себе</span></span>
+          </h1>
+
+          <p class="hero__sub">
+            <span class="ru">Полный цикл ремонта, дизайнерская плитка и натяжные потолки из ткани — всё под ключ. Работаем по смете, без сюрпризов.</span>
+            <span class="ua">Повний цикл ремонту, дизайнерська плитка та натяжні стелі з тканини — усе під ключ. Працюємо за кошторисом, без сюрпризів.</span>
+          </p>
+
+          <div class="hero__actions">
+            <a href="#quiz-section" class="btn btn--primary btn--lg">
+              <span class="ru">Рассчитать стоимость</span>
+              <span class="ua">Розрахувати вартість</span>
+            </a>
+
+            <a href="portfolio.html" class="btn btn--outline btn--lg">
+              <span class="ru">Смотреть работы</span>
+              <span class="ua">Переглянути роботи</span>
+            </a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <span class="hero__stat-num">950</span>
+              <span class="hero__stat-label">
+                <span class="ru">грн/м² плитка декор</span>
+                <span class="ua">грн/м² плитка декор</span>
+              </span>
+            </div>
+
+            <div class="hero__stat-divider"></div>
+
+            <div class="hero__stat">
+              <span class="hero__stat-num">50+</span>
+              <span class="hero__stat-label">
+                <span class="ru">объектов сдано</span>
+                <span class="ua">об'єктів здано</span>
+              </span>
+            </div>
+
+            <div class="hero__stat-divider"></div>
+
+            <div class="hero__stat">
+              <span class="hero__stat-num">4</span>
+              <span class="hero__stat-label">
+                <span class="ru">года на рынке</span>
+                <span class="ua">роки на ринку</span>
+              </span>
+            </div>
+
+            <div class="hero__stat-divider"></div>
+
+            <div class="hero__stat">
+              <span class="hero__stat-num">100%</span>
+              <span class="hero__stat-label">
+                <span class="ru">под ключ</span>
+                <span class="ua">під ключ</span>
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="hero__scroll">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="section-tag">
+            <span class="ru">Что мы делаем</span>
+            <span class="ua">Що ми робимо</span>
+          </div>
+
+          <h2 class="section-title">
+            <span class="ru">Три направления — один мастер</span>
+            <span class="ua">Три напрямки — один майстер</span>
+          </h2>
+
+          <p style="color: var(--text2); max-width: 640px; margin: 16px auto 0;">
+            <span class="ru">Каждое направление — отдельная технология и экспертиза. Можете заказать одно или всё сразу.</span>
+            <span class="ua">Кожен напрямок — окрема технологія та експертиза. Можна замовити одне або все одразу.</span>
+          </p>
+        </div>
+
+        <div class="services__grid">
+
+          <article class="service-card">
+            <span class="service-card__number">01</span>
+            <span class="service-card__icon">🔑</span>
+
+            <h3 class="service-card__title">
+              <span class="ru">Ремонт под ключ</span>
+              <span class="ua">Ремонт під ключ</span>
+            </h3>
+
+            <p class="service-card__desc">
+              <span class="ru">Полный цикл: дизайн, смета, демонтаж, черновые работы, сантехника, электрика, гипсокартон, малярка, плитка, полы, двери, сборка мебели.</span>
+              <span class="ua">Повний цикл: дизайн, кошторис, демонтаж, чорнові роботи, сантехніка, електрика, гіпсокартон, малярка, плитка, підлоги, двері, збирання меблів.</span>
+            </p>
+
+            <ul class="service-card__list">
+              <li>
+                <span class="ru">3D-визуализация до старта</span>
+                <span class="ua">3D-візуалізація до старту</span>
+              </li>
+              <li>
+                <span class="ru">Работа по согласованной смете</span>
+                <span class="ua">Робота за погодженим кошторисом</span>
+              </li>
+              <li>
+                <span class="ru">Все виды отделки</span>
+                <span class="ua">Всі види оздоблення</span>
+              </li>
+              <li>
+                <span class="ru">Проектирование и сборка мебели</span>
+                <span class="ua">Проектування та збирання меблів</span>
+              </li>
+            </ul>
+
+            <a href="remont/index.html" class="service-card__link">
+              <span class="ru">Подробнее об услуге →</span>
+              <span class="ua">Детальніше про послугу →</span>
+            </a>
+          </article>
+
+          <article class="service-card service-card--featured">
+            <span class="service-card__number">02</span>
+            <span class="service-card__icon">◈</span>
+
+            <h3 class="service-card__title">Плитка ДЕКОР</h3>
+
+            <p class="service-card__desc">
+              <span class="ru">Уникальная технология: дизайнерская плитка наносится прямо на стену. Нет швов, нет подрезки, нет лишних затрат. Дешевле обычной плитки.</span>
+              <span class="ua">Унікальна технологія: дизайнерська плитка наноситься прямо на стіну. Немає швів, підрізки, зайвих витрат. Дешевше за звичайну плитку.</span>
+            </p>
+
+            <div class="service-card__price">
+              <span class="price-value">950</span>
+              <span class="price-unit">
+                <span class="ru">грн/м²<br>материал + работа</span>
+                <span class="ua">грн/м²<br>матеріал + робота</span>
+              </span>
+            </div>
+
+            <a href="plitka/index.html" class="service-card__link">
+              <span class="ru">Технология и примеры →</span>
+              <span class="ua">Технологія та приклади →</span>
+            </a>
+          </article>
+
+          <article class="service-card">
+            <span class="service-card__number">03</span>
+            <span class="service-card__icon">▭</span>
+
+            <h3 class="service-card__title">
+              <span class="ru">Натяжные потолки из ткани</span>
+              <span class="ua">Натяжні стелі з тканини</span>
+            </h3>
+
+            <p class="service-card__desc">
+              <span class="ru">ЭКО-потолки из ткани — внешне как дорогой бетонный потолок, по цене плёнки. Не лопаются на морозе, антиаллергенные, подходят для влажных помещений.</span>
+              <span class="ua">ЕКО-стелі з тканини — зовні як дорога бетонна стеля, за ціною плівки. Не лопаються на морозі, антиалергенні, підходять для вологих приміщень.</span>
+            </p>
+
+            <ul class="service-card__list">
+              <li>
+                <span class="ru">Не лопается на морозе</span>
+                <span class="ua">Не лопається на морозі</span>
+              </li>
+              <li>
+                <span class="ru">Антиаллергенный, ЭКО-материал</span>
+                <span class="ua">Антиалергенний, ЕКО-матеріал</span>
+              </li>
+              <li>
+                <span class="ru">Парящий потолок и теневой шов</span>
+                <span class="ua">Паряча стеля та тіньовий шов</span>
+              </li>
+            </ul>
+
+            <a href="potolki/index.html" class="service-card__link">
+              <span class="ru">Виды потолков и цены →</span>
+              <span class="ua">Види стель і ціни →</span>
+            </a>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="why">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="section-tag">
+            <span class="ru">Почему выгодно</span>
+            <span class="ua">Чому вигідно</span>
+          </div>
+
+          <h2 class="section-title">
+            <span class="ru">Наша цена против рынка</span>
+            <span class="ua">Наша ціна проти ринку</span>
+          </h2>
+        </div>
+
+        <div class="why__grid">
+
+          <div class="why__card">
+            <div class="why__card-label">
+              <span class="ru">Плитка</span>
+              <span class="ua">Плитка</span>
+            </div>
+
+            <h3>
+              <span class="ru">Обычная плитка vs Плитка ДЕКОР</span>
+              <span class="ua">Звичайна плитка vs Плитка ДЕКОР</span>
+            </h3>
+
+            <p>
+              <span class="ru">Сравните, что вы получаете за свои деньги.</span>
+              <span class="ua">Порівняйте, що ви отримуєте за свої гроші.</span>
+            </p>
+
+            <div class="why__compare">
+              <div class="why__compare-item why__compare-item--bad">
+                <span class="why__compare-label">
+                  <span class="ru">Обычная плитка</span>
+                  <span class="ua">Звичайна плитка</span>
+                </span>
+                <div class="why__compare-price">1 800–2 000 грн</div>
+                <small>
+                  <span class="ru">Плитка + клей + работа + затирка + подрезка</span>
+                  <span class="ua">Плитка + клей + робота + затирка + підрізка</span>
+                </small>
+              </div>
+
+              <div class="why__compare-vs">VS</div>
+
+              <div class="why__compare-item why__compare-item--good">
+                <span class="why__compare-label">Плитка ДЕКОР</span>
+                <div class="why__compare-price">950 грн</div>
+                <small>
+                  <span class="ru">Материал + работа + уникальный дизайн</span>
+                  <span class="ua">Матеріал + робота + унікальний дизайн</span>
+                </small>
+              </div>
+            </div>
+          </div>
+
+          <div class="why__card">
+            <div class="why__card-label">
+              <span class="ru">Потолки</span>
+              <span class="ua">Стелі</span>
+            </div>
+
+            <h3>
+              <span class="ru">Плёнка vs Ткань</span>
+              <span class="ua">Плівка vs Тканина</span>
+            </h3>
+
+            <p>
+              <span class="ru">ЭКО-материал по цене плёнки.</span>
+              <span class="ua">ЕКО-матеріал за ціною плівки.</span>
+            </p>
+
+            <div class="why__compare">
+              <div class="why__compare-item why__compare-item--bad">
+                <span class="why__compare-label">
+                  <span class="ru">Плёночный потолок</span>
+                  <span class="ua">Плівкова стеля</span>
+                </span>
+                <div class="why__compare-price">от 600 грн</div>
+                <small>
+                  <span class="ru">ПВХ, выделяет фенолы, лопается на морозе</span>
+                  <span class="ua">ПВХ, виділяє феноли, лопається на морозі</span>
+                </small>
+              </div>
+
+              <div class="why__compare-vs">VS</div>
+
+              <div class="why__compare-item why__compare-item--good">
+                <span class="why__compare-label">
+                  <span class="ru">Тканевый потолок</span>
+                  <span class="ua">Тканинна стеля</span>
+                </span>
+                <div class="why__compare-price">= цена плёнки</div>
+                <small>
+                  <span class="ru">ЭКО, дышит, морозостойкий, смотрится как бетон</span>
+                  <span class="ua">ЕКО, дихає, морозостійкий, виглядає як бетон</span>
+                </small>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="why__features">
+
+          <div class="why__feature">
+            <span class="why__feature-icon">✓</span>
+            <div>
+              <h4>
+                <span class="ru">Работа по смете</span>
+                <span class="ua">Робота за кошторисом</span>
+              </h4>
+              <p>
+                <span class="ru">Фиксируем цену до начала работ. Никаких сюрпризов.</span>
+                <span class="ua">Фіксуємо ціну до початку робіт. Жодних сюрпризів.</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="why__feature">
+            <span class="why__feature-icon">✓</span>
+            <div>
+              <h4>
+                <span class="ru">3D-визуализация</span>
+                <span class="ua">3D-візуалізація</span>
+              </h4>
+              <p>
+                <span class="ru">Увидите результат до начала ремонта.</span>
+                <span class="ua">Побачите результат до початку ремонту.</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="why__feature">
+            <span class="why__feature-icon">✓</span>
+            <div>
+              <h4>
+                <span class="ru">Один мастер</span>
+                <span class="ua">Один майстер</span>
+              </h4>
+              <p>
+                <span class="ru">Личная ответственность за качество.</span>
+                <span class="ua">Особиста відповідальність за якість.</span>
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="section-tag">
+            <span class="ru">Процесс</span>
+            <span class="ua">Процес</span>
+          </div>
+
+          <h2 class="section-title">
+            <span class="ru">Как мы работаем</span>
+            <span class="ua">Як ми працюємо</span>
+          </h2>
+        </div>
+
+        <div class="process__steps">
+
+          <div class="process__step">
+            <div class="process__step-num">1</div>
+            <h3>
+              <span class="ru">Замер и консультация</span>
+              <span class="ua">Замір та консультація</span>
+            </h3>
+            <p>
+              <span class="ru">Приезжаем, смотрим объект, обсуждаем задачи.</span>
+              <span class="ua">Приїжджаємо, дивимось об'єкт, обговорюємо завдання.</span>
+            </p>
+          </div>
+
+          <div class="process__step">
+            <div class="process__step-num">2</div>
+            <h3>
+              <span class="ru">Смета и 3D-проект</span>
+              <span class="ua">Кошторис і 3D-проєкт</span>
+            </h3>
+            <p>
+              <span class="ru">Фиксируем стоимость, показываем, как будет выглядеть результат.</span>
+              <span class="ua">Фіксуємо вартість, показуємо, як виглядатиме результат.</span>
+            </p>
+          </div>
+
+          <div class="process__step">
+            <div class="process__step-num">3</div>
+            <h3>
+              <span class="ru">Выполняем работы</span>
+              <span class="ua">Виконуємо роботи</span>
+            </h3>
+            <p>
+              <span class="ru">Работаем по плану, держим в курсе, убираем за собой.</span>
+              <span class="ua">Працюємо за планом, тримаємо в курсі, прибираємо за собою.</span>
+            </p>
+          </div>
+
+          <div class="process__step">
+            <div class="process__step-num">4</div>
+            <h3>
+              <span class="ru">Сдача объекта</span>
+              <span class="ua">Здача об'єкта</span>
+            </h3>
+            <p>
+              <span class="ru">Принимаете работу — всё как договаривались.</span>
+              <span class="ua">Приймаєте роботу — все як домовлялись.</span>
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="portfolio">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="section-tag">
+            <span class="ru">Наши работы</span>
+            <span class="ua">Наші роботи</span>
+          </div>
+
+          <h2 class="section-title">
+            <span class="ru">Портфолио</span>
+            <span class="ua">Портфоліо</span>
+          </h2>
+        </div>
+
+        <div class="portfolio__grid">
+
+          <div class="portfolio__item portfolio__item--tall portfolio__item--no-img">
+            <div class="portfolio__overlay">
+              <span>Плитка декор</span>
+            </div>
+          </div>
+
+          <div class="portfolio__item portfolio__item--no-img">
+            <div class="portfolio__overlay">
+              <span>
+                <span class="ru">Ремонт ванной</span>
+                <span class="ua">Ремонт ванної</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="portfolio__item portfolio__item--no-img">
+            <div class="portfolio__overlay">
+              <span>
+                <span class="ru">Ремонт квартиры</span>
+                <span class="ua">Ремонт квартири</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="portfolio__item portfolio__item--wide portfolio__item--no-img">
+            <div class="portfolio__overlay">
+              <span>
+                <span class="ru">Декоративная отделка</span>
+                <span class="ua">Декоративне оздоблення</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="portfolio__item portfolio__item--no-img">
+            <div class="portfolio__overlay">
+              <span>
+                <span class="ru">Натяжной потолок</span>
+                <span class="ua">Натяжна стеля</span>
+              </span>
+            </div>
+          </div>
+
+        </div>
+
+        <div style="text-align: center;">
+          <a href="portfolio.html" class="btn btn--primary btn--lg">
+            <span class="ru">Смотреть все работы →</span>
+            <span class="ua">Переглянути всі роботи →</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="quiz" id="quiz-section">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="section-tag">
+            <span class="ru">Быстрый расчёт</span>
+            <span class="ua">Швидкий розрахунок</span>
+          </div>
+
+          <h2 class="section-title">
+            <span class="ru">Что хотите сделать?</span>
+            <span class="ua">Що хочете зробити?</span>
+          </h2>
+
+          <p style="color: var(--text2); max-width: 620px; margin: 16px auto 0;">
+            <span class="ru">3 вопроса — и мы перезвоним с точной ценой.</span>
+            <span class="ua">3 питання — і ми передзвонимо з точною ціною.</span>
+          </p>
+        </div>
+
+        <form class="quiz__form" id="quizForm">
+
+          <div class="quiz__question">
+            <div class="quiz__question-title">
+              <span class="ru">Что вас интересует?</span>
+              <span class="ua">Що вас цікавить?</span>
+            </div>
+
+            <div class="quiz__options">
+              <button type="button" class="quiz__option" data-value="remont">
+                <span class="quiz__option-icon">🔑</span>
+                <span class="quiz__option-label">
+                  <span class="ru">Ремонт под ключ</span>
+                  <span class="ua">Ремонт під ключ</span>
+                </span>
+              </button>
+
+              <button type="button" class="quiz__option" data-value="plitka">
+                <span class="quiz__option-icon">◈</span>
+                <span class="quiz__option-label">Плитка декор</span>
+              </button>
+
+              <button type="button" class="quiz__option" data-value="potolki">
+                <span class="quiz__option-icon">▭</span>
+                <span class="quiz__option-label">
+                  <span class="ru">Натяжные потолки</span>
+                  <span class="ua">Натяжні стелі</span>
+                </span>
+              </button>
+            </div>
+
+            <input type="hidden" name="service" value="">
+          </div>
+
+          <div class="quiz__question">
+            <div class="quiz__question-title">
+              <span class="ru">Примерная площадь?</span>
+              <span class="ua">Приблизна площа?</span>
+            </div>
+
+            <div class="quiz__options">
+              <button type="button" class="quiz__option" data-value="до 20 м²">
+                <span class="quiz__option-icon">🏠</span>
+                <span class="quiz__option-label">
+                  <span class="ru">до 20 м²</span>
+                  <span class="ua">до 20 м²</span>
+                </span>
+              </button>
+
+              <button type="button" class="quiz__option" data-value="20–50 м²">
+                <span class="quiz__option-icon">🏡</span>
+                <span class="quiz__option-label">
+                  <span class="ru">20–50 м²</span>
+                  <span class="ua">20–50 м²</span>
+                </span>
+              </button>
+
+              <button type="button" class="quiz__option" data-value="более 50 м²">
+                <span class="quiz__option-icon">🏢</span>
+                <span class="quiz__option-label">
+                  <span class="ru">более 50 м²</span>
+                  <span class="ua">більше 50 м²</span>
+                </span>
+              </button>
+            </div>
+
+            <input type="hidden" name="area" value="">
+          </div>
+
+          <div class="quiz__question">
+            <div class="quiz__question-title">
+              <span class="ru">Оставьте номер — перезвоним за 30 минут</span>
+              <span class="ua">Залиште номер — передзвонимо за 30 хвилин</span>
+            </div>
+
+            <div class="quiz__inputs">
+              <div class="contact-form__group">
+                <input type="text" class="contact-form__input" id="quiz-name" name="name" placeholder=" " required>
+                <label class="contact-form__label" for="quiz-name">
+                  <span class="ru">Ваше имя</span>
+                  <span class="ua">Ваше ім'я</span>
+                </label>
+              </div>
+
+              <div class="contact-form__group">
+                <input type="tel" class="contact-form__input" id="quiz-phone" name="phone" placeholder=" " required>
+                <label class="contact-form__label" for="quiz-phone">
+                  <span class="ru">Телефон</span>
+                  <span class="ua">Телефон</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full">
+            <span class="ru">Жду звонка →</span>
+            <span class="ua">Чекаю дзвінка →</span>
+          </button>
+
+          <div class="quiz__success">
+            <span class="ru">✓ Заявка отправлена! Перезвоним в течение 30 минут.</span>
+            <span class="ua">✓ Заявку надіслано! Передзвонимо протягом 30 хвилин.</span>
+          </div>
+
+          <p class="contact-form__note">
+            <span class="ru">Без спама. Только один звонок по вашему вопросу.</span>
+            <span class="ua">Без спаму. Лише один дзвінок з вашого питання.</span>
+          </p>
+
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer__inner">
+
+        <div>
+          <a href="index.html" class="logo">
+            <span class="logo__icon">◆</span>
+            <span class="logo__text">PLITKA.FUN</span>
+          </a>
+
+          <p class="footer__desc">
+            <span class="ru">Ремонт под ключ, дизайнерская плитка и натяжные потолки в Киеве. Работаем по смете — без сюрпризов.</span>
+            <span class="ua">Ремонт під ключ, дизайнерська плитка та натяжні стелі у Києві. Працюємо за кошторисом — без сюрпризів.</span>
+          </p>
+        </div>
+
+        <div>
+          <h4 style="margin-bottom: 16px; font-size: 0.9rem;">
+            <span class="ru">Услуги</span>
+            <span class="ua">Послуги</span>
+          </h4>
+
+          <div class="footer__links">
+            <a href="remont/index.html" class="footer__link">
+              <span class="ru">Ремонт под ключ</span>
+              <span class="ua">Ремонт під ключ</span>
+            </a>
+
+            <a href="plitka/index.html" class="footer__link">Плитка ДЕКОР</a>
+
+            <a href="potolki/index.html" class="footer__link">
+              <span class="ru">Натяжные потолки</span>
+              <span class="ua">Натяжні стелі</span>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 style="margin-bottom: 16px; font-size: 0.9rem;">
+            <span class="ru">Контакты</span>
+            <span class="ua">Контакти</span>
+          </h4>
+
+          <div class="footer__contact">
+            <a href="tel:+380663794857" class="footer__phone">+38 066 379 48 57</a>
+            <a href="mailto:b45464750@gmail.com" class="footer__link">b45464750@gmail.com</a>
+
+            <p class="footer__city">
+              <span class="ru">Киев</span>
+              <span class="ua">Київ</span>
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        © 2026 plitka.fun ·
+        <span class="ru">Ремонт под ключ в Киеве</span>
+        <span class="ua">Ремонт під ключ у Києві</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <button class="scroll-top" type="button" aria-label="Наверх">↑</button>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
+
+1
+Если JS лежит не в папке js/, поправьте путь внизу файла.
+html
+
+27282425262122231819201516171213149101156782341
+
+
+2. Добавьте этот код в конец style.css
+Ваш основной CSS хороший. Просто добавьте эти блоки в самый конец файла.
+css
+
+/* ===========================
+LANGUAGE LOGIC
+=========================== */
+html[lang="ru"] .ua,
+html[lang="ua"] .ru {
+  display: none !important;
+}
+
+/* ===========================
+BUTTON DISABLED
+=========================== */
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* ===========================
+PROCESS
+=========================== */
+.process {
+  padding: 100px 0;
+  background: var(--bg2);
+}
+
+.process__steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.process__step {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  transition: var(--trans);
+}
+
+.process__step:hover {
+  transform: translateY(-4px);
+  border-color: rgba(200,169,110,0.22);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+}
+
+.process__step-num {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  color: var(--accent);
+  background: rgba(200,169,110,0.12);
+  border: 1px solid rgba(200,169,110,0.25);
+  margin-bottom: 18px;
+}
+
+.process__step h3 {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+
+.process__step p {
+  font-size: 0.88rem;
+  color: var(--text2);
+  line-height: 1.6;
+}
+
+/* ===========================
+QUIZ
+=========================== */
+.quiz {
+  padding: 100px 0;
+  background: var(--bg);
+}
+
+.quiz__form {
+  max-width: 900px;
+  margin: 0 auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 40px;
+}
+
+.quiz__question {
+  margin-bottom: 28px;
+}
+
+.quiz__question-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: var(--text);
+}
+
+.quiz__options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.quiz__option {
+  background: var(--bg3);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 14px;
+  cursor: pointer;
+  transition: var(--trans);
+  text-align: center;
+  font-family: inherit;
+  color: var(--text);
+}
+
+.quiz__option:hover {
+  border-color: rgba(200,169,110,0.35);
+  transform: translateY(-2px);
+}
+
+.quiz__option.active {
+  border-color: var(--accent);
+  background: rgba(200,169,110,0.09);
+}
+
+.quiz__option-icon {
+  display: block;
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+  color: var(--accent);
+}
+
+.quiz__option-label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.quiz__inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.quiz__success {
+  display: none;
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: rgba(80,200,120,0.1);
+  border: 1px solid rgba(80,200,120,0.25);
+  color: #8ee6a7;
+  font-size: 0.9rem;
+}
+
+.quiz__success.visible {
+  display: block;
+}
+
+/* ===========================
+PORTFOLIO PLACEHOLDER FIX
+=========================== */
+.portfolio__item--no-img {
+  position: relative;
+}
+
+.portfolio__item--no-img::after {
+  content: none;
+}
+
+.portfolio__item--no-img .portfolio__overlay {
+  opacity: 1;
+  background: linear-gradient(to top, rgba(0,0,0,0.62) 0%, rgba(0,0,0,0.12) 55%, transparent 100%);
+}
+
+/* ===========================
+PROCESS RESPONSIVE
+=========================== */
+@media (max-width: 1024px) {
+  .process__steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .quiz__options {
+    grid-template-columns: 1fr;
+  }
+
+  .quiz__inputs {
+    grid-template-columns: 1fr;
+  }
+
+  .quiz__form {
+    padding: 24px 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .process__steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+27282526232421221920171814151612131011896745231
+3. Создайте файл js/app.js
+Если папки js нет, создайте её и внутри файл app.js.
+javascript
+
+document.addEventListener('DOMContentLoaded', () => {
+
+  /* ===========================
+  LANGUAGE SWITCHER
+  =========================== */
+  const html = document.documentElement;
+  const langToggle = document.getElementById('langToggle');
+
+  function setLang(lang) {
+    html.setAttribute('lang', lang);
+    localStorage.setItem('siteLang', lang);
+
+    if (langToggle) {
+      langToggle.querySelectorAll('[data-lang]').forEach(item => {
+        if (item.dataset.lang === lang) {
+          item.classList.add('active');
+        } else {
+          item.classList.remove('active');
+        }
+      });
+    }
+  }
+
+  const savedLang = localStorage.getItem('siteLang') || 'ru';
+  setLang(savedLang);
+
+  if (langToggle) {
+    langToggle.addEventListener('click', () => {
+      const currentLang = html.getAttribute('lang') || 'ru';
+      const newLang = currentLang === 'ru' ? 'ua' : 'ru';
+      setLang(newLang);
+    });
+  }
+
+  /* ===========================
+  HEADER SCROLL
+  =========================== */
+  const header = document.querySelector('.header');
+
+  function headerScroll() {
+    if (!header) return;
+
+    if (window.scrollY > 40) {
+      header.classList.add('scrolled');
+    } else {
+      header.classList.remove('scrolled');
+    }
+  }
+
+  window.addEventListener('scroll', headerScroll);
+  headerScroll();
+
+  /* ===========================
+  BURGER MENU
+  =========================== */
+  const burger = document.querySelector('.burger');
+  const nav = document.getElementById('nav');
+
+  if (burger && nav) {
+    burger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      nav.classList.toggle('open');
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!nav.contains(e.target) && !burger.contains(e.target)) {
+        nav.classList.remove('open');
+      }
+    });
+
+    nav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+      });
+    });
+  }
+
+  /* ===========================
+  SCROLL TOP
+  =========================== */
+  const scrollTopBtn = document.querySelector('.scroll-top');
+
+  if (scrollTopBtn) {
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 600) {
+        scrollTopBtn.classList.add('visible');
+      } else {
+        scrollTopBtn.classList.remove('visible');
+      }
+    });
+
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+  }
+
+  /* ===========================
+  QUIZ OPTIONS
+  =========================== */
+  const quizOptionGroups = document.querySelectorAll('.quiz__options');
+
+  quizOptionGroups.forEach(group => {
+    group.addEventListener('click', (e) => {
+      const option = e.target.closest('.quiz__option');
+      if (!option) return;
+
+      group.querySelectorAll('.quiz__option').forEach(item => {
+        item.classList.remove('active');
+      });
+
+      option.classList.add('active');
+
+      const question = option.closest('.quiz__question');
+      const hiddenInput = question ? question.querySelector('input[type="hidden"]') : null;
+
+      if (hiddenInput && option.dataset.value) {
+        hiddenInput.value = option.dataset.value;
+      }
+    });
+  });
+
+  /* ===========================
+  QUIZ FORM
+  =========================== */
+  const quizForm = document.getElementById('quizForm');
+
+  if (quizForm) {
+    quizForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const success = quizForm.querySelector('.quiz__success');
+      const submitBtn = quizForm.querySelector('[type="submit"]');
+
+      if (success) {
+        success.classList.add('visible');
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+      }
+
+      quizForm.reset();
+
+      setTimeout(() => {
+        if (success) {
+          success.classList.remove('visible');
+        }
+
+        if (submitBtn) {
+          submitBtn.disabled = false;
+        }
+      }, 5000);
+    });
+  }
+
+});
+
+27282526222324202118191617131415111291078456231
+Что сделать сейчас
+Замените index.html.
+Добавьте код в конец style.css.
+Создайте js/app.js и вставьте туда код.
+Загрузите на GitHub.
+Откройте сайт и сделайте жёсткое обновление:
